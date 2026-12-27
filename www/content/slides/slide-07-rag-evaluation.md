@@ -6,11 +6,8 @@ outputs = ["Reveal"]
 math = true
 thumbnail = "/imgs/slides/rag-evaluation.png"
 
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "convex"
-
+[slides]
+class = "wide-text"
 +++
 
 # Evaluating RAG Systems

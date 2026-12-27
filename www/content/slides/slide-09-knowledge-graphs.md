@@ -6,11 +6,8 @@ outputs = ["Reveal"]
 math = true
 thumbnail = "/imgs/slides/more_futuristic_quantum_ai_t.png"
 
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
+[slides]
+class = "wide-text"
 +++
 {{< slide background-image="/imgs/slides/more_futuristic_quantum_ai_t.png" >}}
 <div style="margin:0; padding: 50; background-color: rgba(0,0,0,0.5); min-hight:100%; min-width:100%" >

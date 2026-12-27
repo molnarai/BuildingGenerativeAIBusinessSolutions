@@ -1,20 +1,29 @@
-#baseURL = 'http://www.insight.gsu.edu'
-#baseURL = 'https://molnarai.github.io/BuildingGenerativeAIBusinessSolutions/'
-baseURL = 'https://msa8700.molnar.ai'
-
+# Class site MSA 8700. Layouts, styles, slides and shorthands come from the shared molnar.ai theme
+# (github.com/molnarai/molnar-hugo-theme); its version is pinned in go.mod.
+_merge = "deep"
+baseURL = 'https://msa8700.molnar.ai/'
 languageCode = 'en-us'
 title = 'MSA 8700'
-theme = ['pmolnar', 'reveal-hugo']
 buildFuture = true
+
+[module]
+  [[module.imports]]
+    path = "github.com/molnarai/molnar-hugo-theme"
 
 [services]
   [services.googleAnalytics]
     ID = "G-76SMSN09P2"
 
-[Params]
+[params]
+  kind = "course"
+  org = "gsu"
+  math = true
   description = "MSA 8700 - Building Generative AI Business Solutions"
-  images = ['/digital-garden-logo.png']
-  enableSearch = true
+
+# To add slide styles of your own later, put a file into assets/css/ and name it here (for all decks),
+# or under [slides] in one deck:
+# [params.slides]
+#   css = "css/my-slides.css"
 
 [menu]
 [[menu.main]]
@@ -56,54 +65,13 @@ buildFuture = true
 [[menu.main]]
   name = 'GitHub'
   url = 'https://github.com/molnarai/BuildingGenerativeAIBusinessSolutions'
-  html = '<i class="fab fa-github" style="font-size:24px"></i>'
   weight = 8
 
-
-# syntax highlight settings
-[markup]
-  [markup.highlight]
-    # style = "dracula"
-    style = "friendly"  # or github, dracula, etc."monokai"
-    lineNos = false
-    lineNumbersInTable = false
-  [markup.goldmark.renderer]
-    # Enable to include inline HTML
-    unsafe = true
-  [markup.goldmark.extensions.passthrough]
-    enable = true
-    [markup.goldmark.extensions.passthrough.delimiters]
-      block = [['$$', '$$'], ['\[', '\]']]
-      inline = [['$', '$'], ['\(', '\)']]
-
-
-[outputFormats.Reveal]
-baseName = "index"
-mediaType = "text/html"
-isHTML = true
-
-[params.reveal_hugo]
-theme = "black"
-highlight_theme = "monokai"
-slide_number = true
-history = true
-transition = "slide"
-
+# Transcripts of podcasts and videos are read from here
 [security]
   [security.http]
-    urls = ['.*insight-gsu-edu-msa8700-public-files-us-east-1\.s3\.us-east-1\.amazonaws\.com.*', '.*cdn\.jsdelivr\.net.*']
-
-[sitemap]
-  changeFreq = ''
-  disable = false
-  filename = 'sitemap.xml'
-  priority = -1
+    urls = ['.*insight-gsu-edu-msa8700-public-files-us-east-1\.s3\.us-east-1\.amazonaws\.com.*']
 
 [taxonomies]
   category = "categories"
   tag = "tags"
-
-[params.wiki]
-  enableSearch = true
-  enableTOC = true
-  enableBreadcrumbs = true

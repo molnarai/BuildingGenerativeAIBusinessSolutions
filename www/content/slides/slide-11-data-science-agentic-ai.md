@@ -6,11 +6,8 @@ outputs = ["Reveal"]
 math = true
 thumbnail = "/imgs/slides/data_science_agentic_ai_title_img.png"
 
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
+[slides]
+class = "wide-text"
 +++
 
 {{< slide background-image="/imgs/slides/data_science_agentic_ai_title_img.png" >}}

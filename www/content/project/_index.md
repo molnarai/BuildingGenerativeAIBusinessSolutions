@@ -1,6 +1,8 @@
 ---
 title: Project
 description: Instructions for group project
+# shown on the home page
+summary: "This semester-long project centers on developing a Document-Driven Agentic Intelligence System (DAIS) utilizing a business-relevant document corpus and a multi-agent architecture. Students will choose from three variations - knowledge graph construction, research advising, or scientific/business discovery - and design the system around a defined user persona. The project involves building a data pipeline for document ingestion and processing, coupled with interactive and batch query interfaces for human and automated evaluation. Ultimately, students will deliver a fully functional, demonstrably effective DAIS, assessed through a student-constructed test set and culminating in a technical report, demo video, and in-class presentation."
 ---
 <!-- **[Guidelines for Final Project Presentation](project-final-presentation/)** -->
 

@@ -5,12 +5,6 @@ weight = 999
 outputs = ["Reveal"]
 math = true
 thumbnail = "/imgs/slides/Philips_PM5544.svg"
-
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
 +++
 
 {{< slide state="jitter" background-image="/imgs/slides/Philips_PM5544.svg" >}}
