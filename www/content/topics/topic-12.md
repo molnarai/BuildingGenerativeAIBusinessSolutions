@@ -43,5 +43,3 @@ Specialized fusion strategies and visual grounding mechanisms are discussed as t
  5.	RAGFlow Team (2025). "From RAG to Context: 2025 Year-End Review of RAG."https://ragflow.io/blog/rag-review-2025-from-rag-to-context
  6.	Beyer, L., Steiner, A., Pinto, A. S., et al. (2024). "PaliGemma: A Versatile 3B VLM forTransfer." Google DeepMind. https://arxiv.org/abs/2407.07726
  7.	BentoML (2026). "Multimodal AI: Best Open-Source Vision Language Models." https://www.bentoml.com/blog/multimodal-ai-a-guide-to-open-source-vision-language-models
- 
-

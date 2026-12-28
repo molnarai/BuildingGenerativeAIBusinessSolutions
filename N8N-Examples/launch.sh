@@ -19,8 +19,8 @@ mkdir -p $WORK_DIR
 BASE_PORT=23010
 
 SERVER_IP='localhost'
-UID=$(id -u)
-GID=$(id -g)
+#UID=$(id -u)
+#GID=$(id -g)
 
 CONTAINER_NAME="${USER}-n8n-experiments"
 cd "$(dirname "$0")"

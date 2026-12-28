@@ -336,3 +336,4 @@ src/*/data/*
 
 .idea/
 .vscode/
+n8n-experiments-system-store/
