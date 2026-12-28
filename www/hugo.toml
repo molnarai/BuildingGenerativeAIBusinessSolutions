@@ -51,10 +51,6 @@ buildFuture = true
   url = '/project'
   weight = 5
 [[menu.main]]
-  name = 'Resources'
-  url = '/resources'
-  weight = 6
-[[menu.main]]
   name = 'Blog'
   url = '/blog'
   weight = 7

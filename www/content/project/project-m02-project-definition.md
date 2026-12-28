@@ -84,8 +84,8 @@ The diagram should also illustrate the flow of data between these components, st
 
 Use these code examples to build your solution. You are free to include any other framework, as long as it is freely available without licencing restrictions, and can be deployed in a containerized environment on premises. You may use APIs for cloudbased LLMs during development, but your solution needs be able to connect to an on-premises Ollama server.
 
-- [Document Processing Pipeline using Python](../../blog/document-processing/)
-- [Document Processing Pipeline using n8n](../../blog/ai-papers-workflow/)
+- [Document Processing Pipeline using Python](https://modules.molnar.ai/document-processing-with-python/)
+- [Document Processing Pipeline using n8n](https://modules.molnar.ai/pdf-processing-with-n8n/)
 - Examples of Vector Embedding of Text (forthcoming)
 - How to Store and Retrieve Vectors in Databases (forthcoming)
 

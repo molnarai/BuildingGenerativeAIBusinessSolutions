@@ -21,7 +21,7 @@ Use the *Prompting App* at <https://apps.insight.gsu.edu/prompting-exercise/>
 - *There is still a bug that sometimes does show the proper state of the "Select for grading" check-box. Please ignore. The "Completion Summary" shows the your records and selections in the database.*
 - *You can revisit this app and reload at any time until the assignment closes. Your records will be stored in our database.*
 - *Your API keys and Base URLs are stored locally in the browser. If you switch browsers or computers you need to enter them again in the "Configuration Settings".* 
-- *You have access to selected models provided by GSU, though, feel free to explore other models using your OpenAI API key or local installation of Ollama or LM Studio (see [configuration notes](../../resources/resource-cors/))*
+- *You have access to selected models provided by GSU, though, feel free to explore other models using your OpenAI API key or local installation of Ollama or LM Studio (see [configuration notes](https://modules.molnar.ai/cors-for-local-llms/))*
 
 
 ### Instructions:

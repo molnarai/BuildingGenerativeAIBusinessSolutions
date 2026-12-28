@@ -23,7 +23,7 @@ Through a detailed mapping of classic analytics to AI-specific challenges - incl
  - [Data Science for Agentic AI](../../slides/slide-11-data-science-agentic-ai/)
 
 ### Lecture Notes
-- [Data Science for Agentic AI: Managing, Monitoring, and Evaluating Intelligent Agent Systems](../../blog/data-science-for-agentic-ai/)
+- [Data Science for Agentic AI: Managing, Monitoring, and Evaluating Intelligent Agent Systems](https://modules.molnar.ai/data-science-for-agentic-ai/)
 
 ### Mapping Classic Data Science Techniques to Agentic AI Management
 

@@ -19,24 +19,24 @@ Time is given in class to work though the tutorials, though I recommend to start
 - Install an Integrated Development Environment (IDE), such as [Visual Studio Code (VSCode)](https://code.visualstudio.com/), [JupyterLab](https://jupyterlab.readthedocs.io/en/latest/), [Spyder](https://www.spyder-ide.org/), or simiar tool.
 
 #### Tutorials:
-<!-- 1. [Mastering Secure Shell is Key](../../blog/mastering-secure-shell/)
-2. [Version Control with GIT](../../blog/version_control_with_git/)
-3. [Docker Desktop - Zero to Hero](../../blog/docker-desktop-zero-to-hero/) -->
+<!-- 1. [Mastering Secure Shell is Key](https://modules.molnar.ai/secure-shell/)
+2. [Version Control with GIT](https://modules.molnar.ai/version-control-with-git/)
+3. [Docker Desktop - Zero to Hero](https://modules.molnar.ai/docker-desktop/) -->
 
 <div style="display: flex; gap: 20px; margin: 20px 0; flex-wrap: wrap; justify-content: center;">
-    <a href="../../blog/mastering-secure-shell/" style="text-decoration: none; width: 240px;">
+    <a href="https://modules.molnar.ai/secure-shell/" style="text-decoration: none; width: 240px;">
         <div style="border: 2px solid #ccc; border-radius: 8px; padding: 15px; text-align: center; transition: transform 0.2s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
             <div style="font-size: 48px; margin-bottom: 10px;">🔐</div>
             <h4 style="margin: 10px 0; color: #333;">Mastering Secure Shell is Key</h4>
         </div>
     </a>
-    <a href="../../blog/version_control_with_git/" style="text-decoration: none; width: 240px;">
+    <a href="https://modules.molnar.ai/version-control-with-git/" style="text-decoration: none; width: 240px;">
         <div style="border: 2px solid #ccc; border-radius: 8px; padding: 15px; text-align: center; transition: transform 0.2s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
             <div style="font-size: 48px; margin-bottom: 10px;">📦</div>
             <h4 style="margin: 10px 0; color: #333;">Version Control with GIT</h4>
         </div>
     </a>
-    <a href="../../blog/docker-desktop-zero-to-hero/" style="text-decoration: none; width: 240px;">
+    <a href="https://modules.molnar.ai/docker-desktop/" style="text-decoration: none; width: 240px;">
         <div style="border: 2px solid #ccc; border-radius: 8px; padding: 15px; text-align: center; transition: transform 0.2s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
             <div style="font-size: 48px; margin-bottom: 10px;">🐳</div>
             <h4 style="margin: 10px 0; color: #333;">Docker Desktop - Zero to Hero</h4>

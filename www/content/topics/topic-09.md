@@ -24,8 +24,8 @@ Finally, a practical merger and acquisition use case illustrates a multi-layered
  - [Knowledge Graphs](../../slides/slide-09-knowledge-graphs/)
 
 ### Lecture Notes
-- [Knowledge Graphs for Agents](../../blog/knowledge-graphs-for-agents/)
-- [Example Pizza Ontology](../../blog/pizza-ontology/)
+- [Knowledge Graphs for Agents](https://modules.molnar.ai/knowledge-graphs/01-knowledge-graphs-for-agents/)
+- [Example Pizza Ontology](https://modules.molnar.ai/knowledge-graphs/02-pizza-ontology/)
 
 ### Notebooks
 
