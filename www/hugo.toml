@@ -14,10 +14,14 @@ buildFuture = true
   [services.googleAnalytics]
     ID = "G-76SMSN09P2"
 
+[outputs]
+  home = ["html", "rss", "json"]   # index.json: the text of the course, for the assistant
+
 [params]
   kind = "course"
   org = "gsu"
   math = true
+  chat = true        # the assistant of https://chat.molnar.ai; `chat = false` in a page keeps it away from there
   description = "MSA 8700 - Building Generative AI Business Solutions"
 
 # To add slide styles of your own later, put a file into assets/css/ and name it here (for all decks),
