@@ -1,5 +1,5 @@
 ---
-title: "Blog"
+title: "Tutorials & Readings"
 description: "Knowledge Base"
 layout: "blog"
 aliases: [/resources/]

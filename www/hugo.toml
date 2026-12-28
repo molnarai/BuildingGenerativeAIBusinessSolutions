@@ -51,7 +51,7 @@ buildFuture = true
   url = '/project'
   weight = 5
 [[menu.main]]
-  name = 'Blog'
+  name = 'Tutorials & Readings'
   url = '/blog'
   weight = 7
 # [[menu.main]]
@@ -62,6 +62,8 @@ buildFuture = true
   name = 'GitHub'
   url = 'https://github.com/molnarai/BuildingGenerativeAIBusinessSolutions'
   weight = 8
+  [menu.main.params]
+    icon = 'github'   # shown in place of the name
 
 # Transcripts of podcasts and videos are read from here
 [security]
